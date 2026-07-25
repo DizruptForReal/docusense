@@ -1,0 +1,3 @@
+# Normalise line endings in the repository to LF regardless of host OS, so a
+# clone on Linux (including the Docker build) never sees CRLF.
+* text=auto eol=lf

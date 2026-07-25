@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
+# Your private corpus stays local. The bundled sample IS committed, so a fresh
+# clone has something to ingest and query without supplying documents first.
+docs/*
+!docs/.gitkeep
+!docs/sample-corpus.md
