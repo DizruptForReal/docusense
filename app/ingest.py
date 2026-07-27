@@ -196,6 +196,7 @@ def ingest_path(source: Path) -> dict:
         index_name=settings.pinecone_index_name,
         embedding=embeddings,
         namespace=settings.pinecone_namespace,
+        pinecone_api_key=settings.pinecone_api_key,
     )
 
     total_files = 0
